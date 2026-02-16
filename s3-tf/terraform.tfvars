@@ -1,0 +1,11 @@
+instance_type  = "t3.micro"
+key_name       = "my-aws-key"
+pub_key_path   = "~/Desktop/aws/my-aws-key/my-aws-key.pub"
+azs            = 2
+cidr_blocks    = "0.0.0.0/0"
+vpc_cidr       = "10.0.0.0/16"
+default_region = "eu-central-1"
+environment    = "test"
+project_name   = "nginx-project"
+s3_bucket_name = "test-nginx-project-855"
+my_home_ip     = "188.169.39.187"
